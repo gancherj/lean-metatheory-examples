@@ -1,0 +1,14 @@
+name = "lean-metatheory"
+version = "0.1.0"
+defaultTargets = ["lean-metatheory"]
+
+[[lean_lib]]
+name = "LeanMetatheory"
+
+[[lean_exe]]
+name = "lean-metatheory"
+root = "Main"
+
+[[require]]
+name = "aesop"
+git = "https://github.com/leanprover-community/aesop.git"
